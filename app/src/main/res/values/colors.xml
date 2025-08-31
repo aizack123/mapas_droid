@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#10A8E4</color>
+    <color name="colorPrimaryDark">#10A8E4</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <color name="blackUTA">#191919</color>
+    <color name="blackAccent">#2E2E2E</color>
+    <color name="blackAlpha">#c4000000</color>
+    <color name="black">#121212</color>
+
+    <color name="red">#E03232</color>
+    <color name="green">#4DB846</color>
+    <color name="yellow">#FFDA00</color>
+    <color name="orange">#FFBA00</color>
+
+</resources>

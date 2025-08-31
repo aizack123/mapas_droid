@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="match_parent"
+        tools:context=".ui.user.SearchRutaActivity">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+        <LinearLayout
+                android:id="@+id/mapContainer"
+                style="@style/LinearMain"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="0dp">
+
+            <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="80dp"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp">
+
+                <ImageView
+                        android:id="@+id/titlePage"
+                        style="@style/Title"
+                        android:layout_width="match_parent"
+                        android:layout_height="35dp"
+                        android:layout_centerVertical="true"
+                        android:layout_marginTop="0dp"
+                        android:layout_marginBottom="0dp"
+                        android:src="@drawable/logo"
+                        android:text="Dibuja la ruta" />
+
+                <ImageView
+                        android:id="@+id/options"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:background="@drawable/ic_dots" />
+            </RelativeLayout>
+
+            <TextView
+                    android:id="@+id/message"
+                    style="@style/Basic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="Hola Gunar Ortiz selecciona tu linea:"
+                    android:textSize="18sp" />
+
+            <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1">
+
+
+                <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+
+                        android:orientation="vertical"
+                        android:paddingTop="5dp">
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/rv"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="15dp"
+                            android:layout_weight="1"
+                            android:fadeScrollbars="false"
+                            android:layoutAnimation="@anim/layout_animation_fall_down"
+                            android:scrollbarSize="4dp"
+                            android:scrollbarThumbVertical="@color/blackAccent"
+                            android:scrollbars="vertical" />
+
+
+                    <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:gravity="center_vertical">
+
+                        <TextView
+                                style="@style/BasicBold"
+                                android:layout_width="120dp"
+                                android:layout_height="wrap_content"
+                                android:text="Capacidad"
+                                android:textSize="20sp" />
+
+                        <EditText
+                                android:id="@+id/capacidad"
+                                style="@style/Search"
+                                android:layout_marginTop="0dp"
+                                android:layout_marginBottom="0dp"
+                                android:paddingLeft="10dp"
+                                android:paddingRight="10dp"
+                                android:textSize="20sp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginTop="25dp"
+                            android:layout_marginBottom="25dp"
+                            android:gravity="center_vertical">
+
+                        <TextView
+                                style="@style/BasicBold"
+                                android:layout_width="120dp"
+                                android:layout_height="wrap_content"
+                                android:inputType="number"
+                                android:text="Placa"
+                                android:textSize="20sp" />
+
+                        <EditText
+                                android:id="@+id/placa"
+                                style="@style/Search"
+                                android:layout_marginTop="0dp"
+                                android:layout_marginBottom="0dp"
+                                android:paddingLeft="10dp"
+                                android:paddingRight="10dp"
+                                android:textSize="20sp" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </ScrollView>
+
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_alignBottom="@+id/select"
+                    android:background="@color/black"
+                    android:gravity="center_vertical
+"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp">
+
+
+                <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="right|center_vertical">
+
+                    <LinearLayout
+                            android:id="@+id/next"
+                            style="@style/ButtonBlue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="0dp"
+
+                            android:layout_marginBottom="0dp"
+                            android:gravity="center"
+                            android:paddingLeft="20dp"
+                            android:paddingRight="20dp">
+
+                        <TextView
+                                style="@style/Basic"
+                                android:text="Siguiente"
+                                android:textSize="17sp" />
+                        <!--<ImageView-->
+                        <!--style="@style/Icon"-->
+                        <!--android:src="@drawable/ic_add"/>-->
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+            android:id="@+id/cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#c9000000"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:visibility="invisible">
+
+        <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:indeterminateTint="@color/colorPrimary" />
+    </LinearLayout>
+</RelativeLayout>

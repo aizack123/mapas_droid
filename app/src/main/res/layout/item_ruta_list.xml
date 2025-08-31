@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                   android:layout_width="match_parent"
+                                   android:layout_height="65dp"
+                                   app:cardBackgroundColor="@color/blackAccent"
+                                   app:cardCornerRadius="40dp"
+                                   android:orientation="horizontal"
+                                   android:layout_marginLeft="15dp"
+                                   android:layout_marginRight="15dp"
+                                   android:foreground="?android:attr/selectableItemBackground"
+                                   android:layout_marginBottom="20dp">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="start|center_vertical"
+            android:weightSum="1"
+    >
+
+        <LinearLayout
+                android:id="@+id/bgColor"
+                android:cropToPadding="true"
+                android:layout_width="110dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:background="@color/red"
+                android:orientation="vertical">
+            <TextView
+                    android:id="@+id/insignia"
+                    style="@style/BasicLight"
+                    android:textSize="25sp"
+                    android:text="284"
+            />
+            <TextView
+                    android:id="@+id/sindicato"
+                    style="@style/Basic"
+                    android:textSize="12sp"
+                    android:text="San Cristobal"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:layout_marginHorizontal="10dp"
+            />
+        </LinearLayout>
+
+        <TextView
+                android:id="@+id/calles"
+                style="@style/Basic"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Bajo San Isidro - Villa ar…"
+                android:paddingLeft="15dp"
+                android:ellipsize="end"
+                android:singleLine="true"
+        />
+        <TextView
+                android:id="@+id/verMas"
+                style="@style/TextLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ver mas"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="10dp"
+        />
+
+        <RadioButton
+                android:layout_marginRight="10dp"
+
+                app:buttonTint="@android:color/white"
+                android:tag="0"
+                android:tooltipText=""
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/radioButton"/>
+
+        <ImageView
+                android:id="@+id/iconNext"
+                android:visibility="gone"
+                android:layout_marginRight="20dp"
+                android:src="@drawable/ic_arrow"
+                android:layout_width="20dp"
+                android:layout_height="20dp"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

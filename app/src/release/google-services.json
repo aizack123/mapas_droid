@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "663438483339",
+    "firebase_url": "https://uta-prod.firebaseio.com",
+    "project_id": "uta-prod",
+    "storage_bucket": "uta-prod.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663438483339:android:23667155b7a60daad3998e",
+        "android_client_info": {
+          "package_name": "com.gunar.uta"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "663438483339-ucl2kluf9qghd1tfsm0oon1c7ci9rf7p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gunar.uta",
+            "certificate_hash": "33c7dfa1afa085eb398dd3e2f51dc3bb2a72ec7c"
+          }
+        },
+        {
+          "client_id": "663438483339-33ucb2ghjabo1modvrvr7q6oo74p6v5v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxK03jDsxqfUc1Ms_Tfu7akyKFXCCKysI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "663438483339-33ucb2ghjabo1modvrvr7q6oo74p6v5v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:map="http://schemas.android.com/apk/res-auto"
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+>
+
+
+
+
+    <fragment
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/map"
+            tools:context=".ui.user.CallesActivity"
+            android:name="com.google.android.gms.maps.SupportMapFragment"/>
+
+
+    <LinearLayout
+            android:id="@+id/mapContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:background="@color/blackAlpha"
+                android:gravity="start|center_vertical"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp">
+
+            <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="start|center_vertical">
+
+                <TextView
+
+                        style="@style/Title"
+                        android:layout_width="wrap_content"
+                        android:layout_marginTop="0dp"
+                        android:layout_marginBottom="0dp"
+                        android:text="Ruta" />
+
+                <LinearLayout
+                        android:id="@+id/letrero"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="10dp"
+                        android:background="@color/red"
+                        android:cropToPadding="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingLeft="15dp"
+                        android:paddingRight="15dp">
+
+                    <TextView
+                            android:id="@+id/titlePage"
+                            style="@style/BasicLight"
+                            android:text="284"
+                            android:textSize="25sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <RelativeLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_alignBottom="@+id/mapContainer"
+            android:layout_alignParentRight="true"
+            android:layout_marginLeft="70dp"
+            >
+
+        <LinearLayout
+                android:background="@drawable/corners"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="25dp"
+                android:layout_marginBottom="25dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="20dp"
+                android:orientation="vertical"
+                android:backgroundTint="@color/blackAlpha"
+            >
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="22dp"
+                    android:paddingBottom="15dp"
+                    android:paddingLeft="30dp"
+                    android:gravity="center"
+                    android:paddingRight="20dp">
+
+                <TextView
+
+                        style="@style/BasicBold"
+                        android:textSize="18dp"
+                        android:text="Calles transitadas"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        />
+
+                <ImageView
+                        android:foreground="?android:attr/selectableItemBackground"
+                        android:id="@+id/revertButton"
+                        android:layout_alignParentLeft="true"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_swap_vertical"/>
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scrollbars="vertical"
+                    android:scrollbarThumbVertical="@color/blackAccent"/>
+
+
+        </LinearLayout>
+
+        <ImageView
+                android:layout_alignParentLeft="true"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_car_circle"/>
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="105dp"
+        android:layout_height="75dp"
+        android:layout_marginLeft="15dp"
+        >
+    <LinearLayout
+            android:layout_marginTop="10dp"
+            android:id="@+id/bgColor"
+            style="@style/ButtonBlue"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:gravity="center">
+
+
+        <TextView
+                android:id="@+id/insignia"
+                style="@style/BasicLight"
+                android:layout_centerHorizontal="true"
+                android:text="284"
+                android:textSize="20sp" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+            style="@style/ButtonBlue"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginBottom="40dp"
+            android:layout_alignParentTop="true"
+            android:backgroundTint="@color/black"
+            android:gravity="center">
+
+        <ImageView
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:src="@drawable/ic_close"
+                android:ellipsize="end"
+                android:singleLine="true"
+                />
+
+    </LinearLayout>
+</RelativeLayout>

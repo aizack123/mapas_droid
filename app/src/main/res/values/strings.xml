@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">UTA</string>
+    <string name="title_activity_add_map">Map</string>
+    <string name="error_message">Campo Obligatorio</string>
+    <string name="preference_file_key">com.gunar.uta.sharedpreferences</string>
+</resources>
